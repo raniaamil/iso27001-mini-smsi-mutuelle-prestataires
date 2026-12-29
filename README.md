@@ -1,6 +1,6 @@
 # Mini-SMSI ISO 27001 : une mutuelle face à ses prestataires
 
-Mini-SMSI ISO 27001:2022 allégé de Mamori, une mutuelle inventée pour ces projets, centré sur les prestataires : il prolonge l'étude EBIOS RM du projet P2 (dépôt « ebios-rm-mutuelle-prestataires », privé pour le moment).
+Mini-SMSI ISO 27001:2022 allégé de Mamori, une mutuelle inventée pour ces projets, centré sur les prestataires : il prolonge l'étude EBIOS RM du projet P2 (dépôt public : https://github.com/raniaamil/ebios-rm-mutuelle-prestataires).
 
 Version 0.1 · décembre 2026
 
